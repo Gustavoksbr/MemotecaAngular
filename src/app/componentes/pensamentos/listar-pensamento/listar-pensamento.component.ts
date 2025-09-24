@@ -4,7 +4,7 @@ import { RouterLink } from '@angular/router';
 import { PensamentoComponent } from "../pensamento/pensamento.component";
 import { NgFor, NgIf } from '@angular/common';
 import { Pensamento } from '../../../core/model/pensamento';
-import { PensamentoService } from '../../../core/service/pensamento.service';
+import { PensamentoService } from '../../../core/service/pensamento/pensamento.service';
 
 @Component({
   selector: 'app-listar-pensamento',

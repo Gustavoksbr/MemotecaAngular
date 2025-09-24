@@ -4,6 +4,7 @@ import { ListarPensamentoComponent } from './componentes/pensamentos/listar-pens
 import { Erro404Component } from './componentes/erro404/erro404.component';
 import { ExcluirPensamentoComponent } from './componentes/pensamentos/excluir-pensamento/excluir-pensamento.component';
 import { EditarPensamentoComponent } from './componentes/pensamentos/editar-pensamento/editar-pensamento.component';
+import { LoginComponent } from './pages/login/login.component';
 
 export const routes: Routes = [
     {
@@ -21,6 +22,11 @@ export const routes: Routes = [
       path:'',
         component: ListarPensamentoComponent
      },
+
+  {
+    path:'login',
+    component:LoginComponent
+  },
      {
         path:'**',
         component:Erro404Component

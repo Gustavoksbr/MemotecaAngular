@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { PensamentoService } from '../../../core/service/pensamento.service';
+import { PensamentoService } from '../../../core/service/pensamento/pensamento.service';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Pensamento } from '../../../core/model/pensamento';
 

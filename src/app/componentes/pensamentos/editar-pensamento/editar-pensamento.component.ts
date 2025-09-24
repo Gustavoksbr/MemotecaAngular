@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Pensamento } from '../../../core/model/pensamento';
-import { PensamentoService } from '../../../core/service/pensamento.service';
+import { PensamentoService } from '../../../core/service/pensamento/pensamento.service';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
@@ -38,6 +38,6 @@ this.service.editar(this.pensamento).subscribe(()=>{
 })
 }
 cancelar(){
-  this.router.navigate(['/']); 
+  this.router.navigate(['/']);
 }
 }

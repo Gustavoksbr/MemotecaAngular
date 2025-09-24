@@ -3,7 +3,7 @@ import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { Pensamento } from '../../../core/model/pensamento';
-import { PensamentoService } from '../../../core/service/pensamento.service';
+import { PensamentoService } from '../../../core/service/pensamento/pensamento.service';
 
 @Component({
   selector: 'app-criar-pensamento',
